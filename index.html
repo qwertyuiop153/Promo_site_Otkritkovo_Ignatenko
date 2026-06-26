@@ -1,0 +1,656 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Открытково</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    
+    <!-- ШАПКА -->
+    <header class="header">
+        <div class="container">
+            <div class="header-wrapper">
+                <a href="./index.html" class="logo">
+                    <img src="./img/logo.png" alt="">
+                </a>
+                <nav class="nav">
+                    <ul class="nav-list">
+                        <li class="nav-item"><a href="#aboutSection" class="nav-link">О нас</a></li>
+                        <li class="nav-item"><a href="#appSection" class="nav-link">О приложении</a></li>
+                        <li class="nav-item"><a href="#postcardSection" class="nav-link">Открытка</a></li>
+                        <li class="nav-item"><a href="#functionsSection" class="nav-link">Функции</a></li>
+                        <li class="nav-item"><a href="#contactsSection" class="nav-link">Контакты</a></li>
+                        <li class="nav-item"><a href="#reviewsSection" class="nav-link">Отзывы</a></li>
+                    </ul>
+                </nav>
+                <button class="mobile-menu">Меню</button>
+                <a href="#contactsSection" class="btn">Скачать
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M4 12.2743C4 12.654 4.28215 12.9678 4.64823 13.0174L4.75 13.0243L19.75 13.0243C20.1642 13.0243 20.5 12.6885 20.5 12.2743C20.5 11.8946 20.2178 11.5808 19.8518 11.5311L19.75 11.5243L4.75 11.5243C4.33579 11.5243 4 11.8601 4 12.2743Z" fill="#322B2B"/>
+                        <path d="M13.171 17.7672C12.8775 18.0595 12.8765 18.5344 13.1687 18.8279C13.4344 19.0947 13.851 19.1198 14.1451 18.9026L14.2294 18.8302L20.2794 12.8062C20.547 12.5397 20.5714 12.1216 20.3524 11.8275L20.2794 11.7433L14.2294 5.71827C13.9359 5.42598 13.4611 5.42696 13.1688 5.72046C12.9031 5.98728 12.8797 6.40399 13.0982 6.69715L13.171 6.78112L18.687 12.275L13.171 17.7672Z" fill="#322B2B"/>
+                    </svg>
+                </a>
+            </div>
+            <nav class="nav nav-mobile">
+                <ul class="nav-list nav-list-mobile">
+                <li class="nav-item"><a href="#aboutSection" class="nav-link">О нас</a></li>
+                <li class="nav-item"><a href="#appSection" class="nav-link">О приложении</a></li>
+                <li class="nav-item"><a href="#postcardSection" class="nav-link">Открытка</a></li>
+                <li class="nav-item"><a href="#functionsSection" class="nav-link">Функции</a></li>
+                <li class="nav-item"><a href="#contactsSection" class="nav-link">Контакты</a></li>
+                <li class="nav-item"><a href="#reviewsSection" class="nav-link">Отзывы</a></li>
+            </ul>
+            </nav>
+        </div>
+        <div class="line-wrapper">
+            <div class="container">
+                <div class="line"></div>
+            </div>
+        </div>
+    </header>
+
+    <main class="main">
+
+        <!-- БЛОК ПРИВЕТСТВИЯ -->
+        <section class="hero">
+            <div id="falling-items-container" class="falling-items-container falling-items-container--back" aria-hidden="true"></div>
+            <div class="container">
+                <img src="./img/otkritkovo.svg" alt="" class="hero-heading">
+                <h1 class="hero-title">приложение для общения и обмена открытками</h1>
+                <div class="hero-action">
+                    <p>листай</p>
+                    <a href="#aboutSection" class="hero-btn">
+                        <img src="./img/otkr-hero-arrow.svg" class="hero-btn-img" alt="">
+                    </a>
+                </div>
+            </div>
+            <div id="falling-items-container-front" class="falling-items-container falling-items-container--front" aria-hidden="true"></div>
+        </section>
+        
+        <div class="line-wrapper">
+            <div class="container">
+                <div class="line"></div>
+            </div>
+        </div>
+
+        <!-- О НАС -->
+        <section id="aboutSection" class="about">
+            <div class="container">
+                <div class="about-wrapper">
+                    <div class="about-half">
+                        <h2 class="title">О нас</h2>
+                        <p class="about-text about-text-1">Мы — команда энтузиастов, которые верят, что настоящие эмоции живут не в уведомлениях, а в бумажных открытках.</p>
+                        <p class="about-text">В мире, где все общаются через экраны, мы хотим вернуть культуру долгой, осмысленной переписки с людьми из других городов 
+                        и стран, с теми, кто действительно хочет тебя услышать.</p>
+                        <p class="about-text">Наше приложение — это место, где ты находишь друзей по интересам, проходишь анкету, общаешься 24 часа и решаешь: хочешь ли ты получить от этого человека физическую открытку.</p>
+                        <a href="#contactsSection" class="btn about-btn">Скачать
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M4 12.2743C4 12.654 4.28215 12.9678 4.64823 13.0174L4.75 13.0243L19.75 13.0243C20.1642 13.0243 20.5 12.6885 20.5 12.2743C20.5 11.8946 20.2178 11.5808 19.8518 11.5311L19.75 11.5243L4.75 11.5243C4.33579 11.5243 4 11.8601 4 12.2743Z" fill="#322B2B"/>
+                                <path d="M13.171 17.7672C12.8775 18.0595 12.8765 18.5344 13.1687 18.8279C13.4344 19.0947 13.851 19.1198 14.1451 18.9026L14.2294 18.8302L20.2794 12.8062C20.547 12.5397 20.5714 12.1216 20.3524 11.8275L20.2794 11.7433L14.2294 5.71827C13.9359 5.42598 13.4611 5.42696 13.1688 5.72046C12.9031 5.98728 12.8797 6.40399 13.0982 6.69715L13.171 6.78112L18.687 12.275L13.171 17.7672Z" fill="#322B2B"/>
+                            </svg>
+                        </a>
+                        <div class="about-img">
+                            <img src="./img/otkr-about.png" alt="">
+                        </div>
+                    </div>
+                    <div class="about-half">
+                        <div class="process">
+                            <div class="process-item">
+                                <div class="process-stage">
+                                    <div class="number">
+                                        <p>1</p>
+                                        <div class="process-line"></div>
+                                    </div>
+                                    <p class="process-date">Февраль <br> 2026</p>
+                                    
+                                </div>
+                                <article class="card">
+                                    <div class="card-wrapper">
+                                        <div class="card-front">
+                                            <div class="card-img">
+                                                <img src="./img/otkr-process-1.png" alt="">
+                                            </div>
+                                            <h3 class="card-title card-title-1 title">Анализ</h3>
+                                        </div>
+                                        <div class="card-back" style="background-image: url('./img/otkr-back-1.png');"></div>
+                                    </div>
+                                </article>
+                            </div>
+                            <div class="process-item">
+                                <div class="process-stage">
+                                    <div class="number">
+                                        <p>2</p>
+                                        <div class="process-line"></div>
+                                    </div>
+                                    <p class="process-date">Апрель <br> 2026</p>
+                                </div>
+                                <article class="card">
+                                    <div class="card-wrapper">
+                                        <div class="card-front">
+                                            <div class="card-img">
+                                                <img src="./img/otkr-process-2.png" alt="">
+                                            </div>
+                                            <h3 class="card-title card-title-2 title">Разработка</h3>
+                                        </div>
+                                        <div class="card-back" style="background-image: url('./img/otkr-back-2.png');"></div>
+                                    </div>
+                                </article>
+                            </div>
+                            <div class="process-item">
+                                <div class="process-stage">
+                                    <div class="number">
+                                        <p>3</p>
+                                        <div class="process-line"></div>
+                                    </div>
+                                    <p class="process-date">Июнь <br> 2026</p>
+                                </div>
+                                <article class="card">
+                                    <div class="card-wrapper">
+                                        <div class="card-front">
+                                            <div class="card-img">
+                                                <img src="./img/otkr-process-3.png" alt="">
+                                            </div>
+                                            <h3 class="card-title card-title-3 title">Итог</h3>
+                                        </div>
+                                        <div class="card-back" style="background-image: url('./img/otkr-back-3.png');"></div>
+                                    </div>
+                                </article>
+                            </div>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <div class="line-wrapper">
+            <div class="container">
+                <div class="line"></div>
+            </div>
+        </div>
+
+        <!-- О ПРИЛОЖЕНИИ -->
+        <section id="appSection" class="app">
+            <div class="container">
+                <h2 class="title">О приложении</h2>
+                <div class="app-wrapper">
+                    <div class="app-postcard">
+                         <div class="app-postcard-item app-postcard-item-1">
+                            <img src="./img/анимация-письма_0002_Слой-36-копия 1.png" alt="">
+                         </div>
+                         <div class="app-postcard-item app-postcard-item-2">
+                            <img src="./img/анимация-письма_0001_Слой-33-копия 1.png" alt="">
+                         </div>
+                         <div class="app-postcard-item app-postcard-item-3">
+                            <img src="./img/анимация-письма_0000_Слой-38 1.png" alt="">
+                            
+                         </div>
+                         <div class="app-postcard-btn-wrapper">
+                            <p class="postcard-btn-text">нажми</p>
+                            <button class="postcard-btn">
+                                <img src="./img/otkr-postcard-arrow.svg" class="postcard-btn-img" alt="">
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <ol class="app-points">
+                        <li class="app-item">
+                            <div class="number">1</div>
+                            <p class="app-desc">Заполняете анкету и алгоритм находит людей со схожими хобби, типом личности MBTI. Никаких случайных метчей, только те, с кем есть о чём поговорить.</p>
+                        </li>
+                        <li class="app-item">
+                            <div class="number">2</div>
+                            <p class="app-desc">Общайтесь в чате сутки. Если за это время вы не договорились об обмене открытками, то чат закрывается. Честное общение, никаких недосказанностей.</p>
+                        </li>
+                        <li class="app-item">
+                            <div class="number">3</div>
+                            <p class="app-desc">Ваш адрес виден только тому, с кем вы согласились на обмен. Полная безопастность — только доверие и взаимный выбор.</p>
+                        </li>
+                        <li class="app-item">
+                            <div class="number">4</div>
+                            <p class="app-desc">Вы сами выбираете открытку, подписываете её от руки, идёте на почту и отправляте настоящую бумажную карточку.</p>
+                        </li>
+                        <li class="app-item">
+                            <div class="number">5</div>
+                            <p class="app-desc">Видите, где ваша открытка: «отправлено», «в пути», «доставлено». А если человек передумал, то сразу увидите статус «передумал» и не будете ждать зря.</p>
+                        </li>
+                        <li class="app-item">
+                            <div class="number">6</div>
+                            <p class="app-desc">Выполняете задания, получаете марки и покупаете рамки, фоны, бейджи для оформления профиля. Ваш аккаунт становится уникальным.</p>
+                        </li>
+                    </ol>
+                </div>
+               
+            </div>
+        </section>
+
+        <div class="line-wrapper">
+            <div class="container">
+                <div class="line"></div>
+            </div>
+        </div>
+
+        <!-- СОЗДАЙТЕ ОТКРЫТКУ -->
+        <section id="postcardSection" class="postcard">
+            <div class="container">
+                <h2 class="title">Создайте открытку</h2>
+                <div class="postcard-wrapper">
+                    <div class="postcard-elems">
+                        <div class="elems-item">
+                            <p class="elems-title">Марки</p>
+                            <div class="elems-wrapper elems-wrapper-1">
+                                <div class="elems-elem">
+                                    <img src="./img/otkr-postcard-stamp-1.png" alt="">
+                                </div>
+                                <div class="elems-elem">
+                                    <img src="./img/otkr-postcard-stamp-2.png" alt="">
+                                </div>
+                                <div class="elems-elem">
+                                    <img src="./img/otkr-postcard-stamp-3.png" alt="">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="elems-item">
+                            <p class="elems-title">Украшения</p>
+                            <div class="elems-wrapper elems-wrapper-2">
+                                <div class="elems-elem elems-elem-high">
+                                    <img src="./img/otkr-postcard-decor-1.png" alt="" draggable="false">
+                                </div>
+                                <div class="elems-elem">
+                                    <img src="./img/otkr-postcard-decor-2.png" alt="">
+                                </div>
+                                <div class="elems-elem">
+                                    <img src="./img/otkr-postcard-decor-3.png" alt="">
+                                </div>
+                                <div class="elems-elem">
+                                    <img src="./img/otkr-postcard-decor-4.png" alt="">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="elems-item">
+                            <p class="elems-title">Фото</p>
+                            <div class="elems-wrapper elems-wrapper-3">
+                                <div class="elems-elem">
+                                    <img src="./img/otkr-postcard-photo-1.png" alt="">
+                                </div>
+                                <div class="elems-elem">
+                                    <img src="./img/otkr-postcard-photo-2.png" alt="">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="postcard-base">
+                        <div class="postcard-base-container">
+                            <div class="postcard-line"></div>
+                            <div class="postcard-base-img">
+                                <img src="./img/otkr-postcard-base.png" alt="" draggable="false">
+                            </div>
+                            <div class="postcard-drop-layer" aria-label="Область для размещения элементов"></div>
+                        </div>
+                    </div>
+                    <div class="postcard-elems postcard-elems-2">
+                        <div class="elems-item">
+                            <p class="elems-title">Украшения</p>
+                            <div class="elems-wrapper elems-wrapper-4">
+                                <div class="elems-elem">
+                                    <img src="./img/otkr-postcard-decor-5.png" alt="">
+                                </div>
+                                <div class="elems-elem">
+                                    <img src="./img/otkr-postcard-decor-6.png" alt="">
+                                </div>
+                                <div class="elems-elem">
+                                    <img src="./img/otkr-postcard-decor-7.png" alt="">
+                                </div>
+                                <div class="elems-elem">
+                                    <img src="./img/otkr-postcard-decor-8.png" alt="">
+                                </div>
+                                <div class="elems-elem">
+                                    <img src="./img/otkr-postcard-decor-9.png" alt="">
+                                </div>
+                                <div class="elems-elem">
+                                    <img src="./img/otkr-postcard-decor-10.png" alt="">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="elems-item">
+                            <p class="elems-title">Подпись</p>
+                            <div class="elems-wrapper elems-wrapper-5">
+                                <div class="elems-elem">
+                                    <p>Желаю удачи в этом году!</p>
+                                </div>
+                                <div class="elems-elem">
+                                    <p>У тебя все получится!</p>
+                                </div>
+                                <div class="elems-elem">
+                                    <p>Успехов во всех начинаниях!</p>
+                                </div>
+                            </div>
+                        </div>
+                        <a href="#mapSection" class="btn">Отправить
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M4 12.2743C4 12.654 4.28215 12.9678 4.64823 13.0174L4.75 13.0243L19.75 13.0243C20.1642 13.0243 20.5 12.6885 20.5 12.2743C20.5 11.8946 20.2178 11.5808 19.8518 11.5311L19.75 11.5243L4.75 11.5243C4.33579 11.5243 4 11.8601 4 12.2743Z" fill="#322B2B"/>
+                                <path d="M13.171 17.7672C12.8775 18.0595 12.8765 18.5344 13.1687 18.8279C13.4344 19.0947 13.851 19.1198 14.1451 18.9026L14.2294 18.8302L20.2794 12.8062C20.547 12.5397 20.5714 12.1216 20.3524 11.8275L20.2794 11.7433L14.2294 5.71827C13.9359 5.42598 13.4611 5.42696 13.1688 5.72046C12.9031 5.98728 12.8797 6.40399 13.0982 6.69715L13.171 6.78112L18.687 12.275L13.171 17.7672Z" fill="#322B2B"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <p class="postcard-explanation">Перетаскивайте изображения на желаемые области. Как закончите открытку, нажмите на кнопку <span>отправить.</span></p>
+            </div>
+            
+        </section>
+
+        <div class="line-wrapper">
+            <div class="container">
+                <div class="line"></div>
+            </div>
+        </div>
+
+        <!-- КАРТА + ФУНКЦИИ: горизонтальная прокрутка колесиком -->
+        <div class="journey-zone" id="journeyZone">
+            <div class="journey-sticky">
+        <section id="mapSection" class="map journey-map">
+            <div class="map-wrapper">
+                <div class="map-item">
+                    <div class="map-img">
+                        <img src="./img/карта фул.jpg" alt="">
+                    </div>
+                </div>
+                <div class="map-postcards map-end-part" id="mapPostcards">
+                    <img src="./img/otkr-map.png" class="map-post-full" alt="">
+                    <img src="./img/otkr-map-postcards-mobile.png" class="map-post-mobile" alt="">
+                    <img src="./img/otkr-map-postcards-ipad.png" class="map-post-tablet" alt="">
+                </div>
+                <div class="map-flight-layer" id="mapFlightLayer">
+                    <img class="map-flight-line" src="./img/otkr-map-line.svg" alt="" draggable="false">
+                    <div class="map-airline" id="mapAirline">
+                        <img src="./img/otkr-map-airline.svg" alt="" draggable="false">
+                    </div>
+                </div>
+                <h2 class="title map-title map-end-part" id="mapTitle">Ваши открытки по всему миру</h2>
+            </div>
+        </section>
+
+        <!-- ФУНКЦИИ -->
+        <section id="functionsSection" class="functions journey-functions">
+            <div class="container">
+
+                <div class="functions-hidden">
+                    <div class="functions-wrapper">
+
+                    <div class="functions-item">
+                        <div class="functions-img">
+                            <img src="./img/otkr-functions-1.jpg" alt="">
+                            <a href="#contactsSection" class="btn functions-btn">Найти друзей
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M4 12.2743C4 12.654 4.28215 12.9678 4.64823 13.0174L4.75 13.0243L19.75 13.0243C20.1642 13.0243 20.5 12.6885 20.5 12.2743C20.5 11.8946 20.2178 11.5808 19.8518 11.5311L19.75 11.5243L4.75 11.5243C4.33579 11.5243 4 11.8601 4 12.2743Z" fill="#322B2B"/>
+                                    <path d="M13.171 17.7672C12.8775 18.0595 12.8765 18.5344 13.1687 18.8279C13.4344 19.0947 13.851 19.1198 14.1451 18.9026L14.2294 18.8302L20.2794 12.8062C20.547 12.5397 20.5714 12.1216 20.3524 11.8275L20.2794 11.7433L14.2294 5.71827C13.9359 5.42598 13.4611 5.42696 13.1688 5.72046C12.9031 5.98728 12.8797 6.40399 13.0982 6.69715L13.171 6.78112L18.687 12.275L13.171 17.7672Z" fill="#322B2B"/>
+                                </svg>
+                            </a>
+                        </div>
+                        
+                            <h2 class="title functions-title">Общение без границ</h2>
+                            <div class="functions-screens">
+                                <img src="./img/otkr-functions-screens.png" class="functions-screens-full" alt="" loading="lazy">
+                                <img src="./img/otkr-ipad-1.png" class="functions-screens-ipad" alt="" loading="lazy">
+                                <img src="./img/otkr-screens-mobile.png" class="functions-screens-mobile" alt="" loading="lazy">
+                            </div>
+                            <p class="functions-desc">Знакомьтесь с единомышленниками по всему миру: умный алгоритм подберёт людей по интересам и MBTI, подробные анкеты помогут узнать человека, а удобный свайп сделает поиск друзей простым и увлекательным.</p>
+                       
+                    </div>
+                    <div class="functions-item">
+                        <div class="functions-img">
+                            <img src="./img/otkr-functions-2.png" alt="">
+                            <a href="#contactsSection" class="btn functions-btn">За призами
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M4 12.2743C4 12.654 4.28215 12.9678 4.64823 13.0174L4.75 13.0243L19.75 13.0243C20.1642 13.0243 20.5 12.6885 20.5 12.2743C20.5 11.8946 20.2178 11.5808 19.8518 11.5311L19.75 11.5243L4.75 11.5243C4.33579 11.5243 4 11.8601 4 12.2743Z" fill="#322B2B"/>
+                                    <path d="M13.171 17.7672C12.8775 18.0595 12.8765 18.5344 13.1687 18.8279C13.4344 19.0947 13.851 19.1198 14.1451 18.9026L14.2294 18.8302L20.2794 12.8062C20.547 12.5397 20.5714 12.1216 20.3524 11.8275L20.2794 11.7433L14.2294 5.71827C13.9359 5.42598 13.4611 5.42696 13.1688 5.72046C12.9031 5.98728 12.8797 6.40399 13.0982 6.69715L13.171 6.78112L18.687 12.275L13.171 17.7672Z" fill="#322B2B"/>
+                                </svg>
+                            </a>
+                        </div>
+                        
+                            <h2 class="title functions-title">Ежедневные призы</h2>
+                            <div class="functions-screens">
+                                <img src="./img/otkr-functions-screens-2.png" class="functions-screens-full" alt="" loading="lazy">
+                                <img src="./img/otkr-ipad-2.png" class="functions-screens-ipad" alt="" loading="lazy">
+                                <img src="./img/otkr-screens-mobile-2.png" class="functions-screens-mobile" alt="" loading="lazy">
+                            </div>
+                            <p class="functions-desc">Превратите обмен открытками в увлекательную игру: выполняйте ежедневные челленджи, копите марки за вход и обменивайте их на награды, отслеживая свой прогресс.</p>
+                        
+                    </div>
+                    <div class="functions-item">
+                        <div class="functions-img">
+                            <img src="./img/otkr-functions-3.jpg" alt="">
+                            <a href="#contactsSection" class="btn functions-btn">Начать отслеживать
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M4 12.2743C4 12.654 4.28215 12.9678 4.64823 13.0174L4.75 13.0243L19.75 13.0243C20.1642 13.0243 20.5 12.6885 20.5 12.2743C20.5 11.8946 20.2178 11.5808 19.8518 11.5311L19.75 11.5243L4.75 11.5243C4.33579 11.5243 4 11.8601 4 12.2743Z" fill="#322B2B"/>
+                                    <path d="M13.171 17.7672C12.8775 18.0595 12.8765 18.5344 13.1687 18.8279C13.4344 19.0947 13.851 19.1198 14.1451 18.9026L14.2294 18.8302L20.2794 12.8062C20.547 12.5397 20.5714 12.1216 20.3524 11.8275L20.2794 11.7433L14.2294 5.71827C13.9359 5.42598 13.4611 5.42696 13.1688 5.72046C12.9031 5.98728 12.8797 6.40399 13.0982 6.69715L13.171 6.78112L18.687 12.275L13.171 17.7672Z" fill="#322B2B"/>
+                                </svg>
+                            </a>
+                        </div>
+                        
+                            <h2 class="title functions-title">Трекер отправок</h2>
+                            <div class="functions-screens">
+                                <img src="./img/otkr-functions-screens-3.png" class="functions-screens-full" alt="" loading="lazy">
+                                <img src="./img/otkr-ipad-3.png" class="functions-screens-ipad" alt="" loading="lazy">
+                                <img src="./img/otkr-screens-mobile-3.png" class="functions-screens-mobile" alt="" loading="lazy">
+                            </div>
+                            <p class="functions-desc">Визуальный трекер показывает статус всех ваших открыток. Красивые карточки с фотографиями, датами и информацией о получателе превращают обмен в коллекцию моментов. </p>
+                        
+                    </div>
+                    <div class="functions-item">
+                        <div class="functions-img">
+                            <img src="./img/otkr-functions-4.jpg" alt="">
+                            <a href="#contactsSection" class="btn functions-btn">Украсить профиль
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M4 12.2743C4 12.654 4.28215 12.9678 4.64823 13.0174L4.75 13.0243L19.75 13.0243C20.1642 13.0243 20.5 12.6885 20.5 12.2743C20.5 11.8946 20.2178 11.5808 19.8518 11.5311L19.75 11.5243L4.75 11.5243C4.33579 11.5243 4 11.8601 4 12.2743Z" fill="#322B2B"/>
+                                    <path d="M13.171 17.7672C12.8775 18.0595 12.8765 18.5344 13.1687 18.8279C13.4344 19.0947 13.851 19.1198 14.1451 18.9026L14.2294 18.8302L20.2794 12.8062C20.547 12.5397 20.5714 12.1216 20.3524 11.8275L20.2794 11.7433L14.2294 5.71827C13.9359 5.42598 13.4611 5.42696 13.1688 5.72046C12.9031 5.98728 12.8797 6.40399 13.0982 6.69715L13.171 6.78112L18.687 12.275L13.171 17.7672Z" fill="#322B2B"/>
+                                </svg>
+                            </a>
+                        </div>
+                        
+                            <h2 class="title functions-title">Кастомизация профиля</h2>
+                            <div class="functions-screens">
+                                <img src="./img/otkr-functions-screens-4.png" class="functions-screens-full" alt="" loading="lazy">
+                                <img src="./img/otkr-ipad-4.png" class="functions-screens-ipad" alt="" loading="lazy">
+                                <img src="./img/otkr-screens-mobile-4.png" class="functions-screens-mobile" alt="" loading="lazy">
+                            </div>
+                            <p class="functions-desc">Зарабатывайте марки за задания и достижения, тратьте их в магазине на уникальные рамки для аватарки, фоны чатов и профиля, бейджи и стикеры. Ваш стиль виден другим пользоватьям- коллекционируйте редкие предметы и выделяйтесь среди других.</p>
+                        
+                    </div>
+                </div>
+                 <div class="arrows">
+                    <button class="arrow arrow-prev" type="button">
+                        <img src="./img/arrow-left.svg" alt="">
+                    </button>
+                    <button class="arrow arrow-next" type="button">
+                        <img src="./img/arrow-right.svg" alt="">
+                    </button>
+                </div>
+                </div>
+            </div>
+        </section>
+            </div>
+        </div>
+        <div class="line-wrapper">
+            <div class="container">
+                <div class="line"></div>
+            </div>
+        </div>
+
+        <!-- КОНТАКТЫ -->
+        <section id="contactsSection" class="contacts">
+            <div class="container">
+                <h2 class="title">Контакты и ссылки</h2>
+                <p class="contacts-text">Скачивайте приложение, следите за нашими обновлениями, участвуйте в опросах и влияйте на судьбу приложения.</p>
+                <div class="contacts-wrapper">
+                    <a href="" class="contacts-item">
+                        <div class="contacts-img">
+                            <img src="./img/Apple logo.svg" alt="">
+                        </div>
+                        <p>Доступно в <br> <span>App Store</span></p>
+                    </a>
+                    <a href="" class="contacts-item">
+                        <div class="contacts-img">
+                            <img src="./img/Google Play logo.svg" alt="">
+                        </div>
+                        <p>Доступно в <br> <span>Google Play</span></p>
+                    </a>
+                    <a href="" class="contacts-item">
+                        <div class="contacts-img">
+                            <img src="./img/Vector-2.svg" alt="">
+                        </div>
+                        <p>Загрузить на <br> <span>ПК</span></p>
+                    </a>
+                    <a href="" class="contacts-item">
+                        <div class="contacts-img">
+                            <img src="./img/social icons.svg" alt="">
+                        </div>
+                        <p>Открытково во <br> <span>Вконтакте</span></p>
+                    </a>
+                    <a href="" class="contacts-item">
+                        <div class="contacts-img">
+                            <img src="./img/App Gallery icon.svg" alt="">
+                        </div>
+                        <p>Доступно в <br> <span>App Gallery</span></p>
+                    </a>
+                    <a href="" class="contacts-item">
+                        <div class="contacts-img">
+                            <img src="./img/RustoreLogo.svg" alt="">
+                        </div>
+                        <p>Доступно в <br> <span>RuStore</span></p>
+                    </a>
+                    <a href="" class="contacts-item">
+                        <div class="contacts-img">
+                            <img src="./img/Vector-1.svg" alt="">
+                        </div>
+                        <p>Загрузить на <br> <span>Телефон</span></p>
+                    </a>
+                    <a href="" class="contacts-item">
+                        <div class="contacts-img">
+                            <img src="./img/Vector.svg" alt="">
+                        </div>
+                        <p>Открытково в <br> <span>App Store</span></p>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <div class="line-wrapper">
+            <div class="container">
+                <div class="line"></div>
+            </div>
+        </div>
+
+        <!-- ОТЗЫВЫ -->
+        <section id="reviewsSection" class="reviews">
+            <div class="container">
+                <div class="reviews-container">
+                    <h2 class="title">Отзывы</h2>
+                <div class="reviews-wrapper">
+                    <div class="reviews-item">
+                        <div class="reviews-user">
+                            <div class="reviews-photo">
+                                <img src="./img/otkr-user-1.jpg" alt="">
+                            </div>
+                            <div class="reviews-unique">
+                                <p class="reviews-phrase">Крутое приложение!</p>
+                                <p class="reviews-name">@траляла</p>
+                                <p class="reviews-date">08.08.2026(1 месяц назад)</p>
+                            </div>
+                        </div>
+                        <p class="reviews-text">Наконец-то нашел приложение, где люди действительно хотят общаться! Уже получил две открытки: одну из Казани, другую из Берлина. Это маленький праздник каждый раз!</p>
+                    </div>
+                    <div class="reviews-item">
+                        <div class="reviews-user">
+                            <div class="reviews-photo">
+                                <img src="./img/otkr-user-2.jpg" alt="">
+                            </div>
+                            <div class="reviews-unique">
+                                <p class="reviews-phrase">Переводчик огонь!</p>
+                                <p class="reviews-name">@траляла</p>
+                                <p class="reviews-date">08.08.2026(1 месяц назад)</p>
+                            </div>
+                        </div>
+                        <p class="reviews-text">Использую Открытково, чтобы практиковать испанский и французский. Встроенный переводчик спасает, когда не знаю слово. Приложение класс, открытки это всегда приятно!</p>
+                    </div>
+                    <div class="reviews-item">
+                        <div class="reviews-user">
+                            <div class="reviews-photo">
+                                <img src="./img/otkr-user-3.jpg" alt="">
+                            </div>
+                            <div class="reviews-unique">
+                                <p class="reviews-phrase">Посткроссинг тема!</p>
+                                <p class="reviews-name">@траляла</p>
+                                <p class="reviews-date">08.08.2026(1 месяц назад)</p>
+                            </div>
+                        </div>
+                        <p class="reviews-text">Я коллекционирую открытки уже 5 лет, но раньше всё было хаотично: то адрес потеряется, то человек пропадёт. Здесь есть порядок, кто любит построкроссинг - советую сильно.</p>
+                    </div>
+                    <div class="reviews-item">
+                        <div class="reviews-user">
+                            <div class="reviews-photo">
+                                <img src="./img/otkr-user-4.jpg" alt="">
+                            </div>
+                            <div class="reviews-unique">
+                                <p class="reviews-phrase">Безопастность супер!</p>
+                                <p class="reviews-name">@траляла</p>
+                                <p class="reviews-date">08.08.2026(1 месяц назад)</p>
+                            </div>
+                        </div>
+                        <p class="reviews-text">Сначала боялся давать адрес — вдруг сольют? Но в Открытково всё прозрачно: адрес виден только тому, с кем ты сам согласился на обмен. Это очень хорошо, я берегу свой дом)</p>
+                    </div>
+                </div>
+                <div class="reviews-postcards">
+                    <img src="./img/Group 239765.png" class="img-full" alt="">
+                    <img src="./img/mobile.png" class="img-mobile img-hidden" alt="">
+                    <img src="./img/ipad-vert.png" class="img-vert img-hidden" alt="">
+                    <img src="./img/ipad-gor.png" class="img-gor img-hidden" alt="">
+                    <img src="./img/otkr-laptop.png" class="img-laptop img-hidden" alt="">
+                </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="line-wrapper">
+            <div class="container">
+                <div class="line"></div>
+            </div>
+        </div>
+        
+    </main>
+
+    <!-- ПОДВАЛ -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-wrapper">
+                <a href="./index.html" class="logo footer-logo">
+                    <img src="./img/logo.png" alt="">
+                </a>
+                <nav class="nav">
+                    <ul class="nav-list">
+                        <li class="nav-item"><a href="#aboutSection" class="nav-link">О нас</a></li>
+                        <li class="nav-item"><a href="#appSection" class="nav-link">О приложении</a></li>
+                        <li class="nav-item"><a href="#postcardSection" class="nav-link">Открытка</a></li>
+                        <li class="nav-item"><a href="#functionsSection" class="nav-link">Функции</a></li>
+                        <li class="nav-item"><a href="#contactsSection" class="nav-link">Контакты</a></li>
+                        <li class="nav-item"><a href="#reviewsSection" class="nav-link">Отзывы</a></li>
+                        <li class="nav-item"><a href="#" class="nav-link">Политика конфиденциальности</a></li>
+                        <li class="nav-item"><a href="#" class="nav-link">О разработчике</a></li>
+                        <li class="nav-item"><a href="#" class="nav-link">Поддержка</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </footer>
+
+    <script src="./js/index.js"></script>
+</body>
+</html>
